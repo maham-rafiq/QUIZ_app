@@ -1,0 +1,91 @@
+*{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,#071029,#02101a 140%);
+      color:#e6eef8;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:22px;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .card{
+      width:100%;
+      max-width:980px;
+      border-radius:16px;
+      overflow:hidden;
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:18px;
+      padding:18px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      box-shadow:0 14px 48px rgba(2,6,23,0.6);
+    }
+
+    @media (max-width:900px){ .card{ grid-template-columns:1fr; } }
+
+    main{padding:8px 6px}
+    aside.side{padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.01),rgba(255,255,255,0.005))}
+
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#7c5cff,#00d4ff);display:flex;align-items:center;justify-content:center;font-weight:900;color:#02101a}
+
+    h1{font-size:20px;margin-bottom:6px}
+    p.lead{color:#9aa9bf;font-size:13px;margin-bottom:12px}
+    .question-area{background:transparent;padding:10px;border-radius:12px}
+    .meta-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+    .q-number{color:#9aa9bf;font-weight:700}
+    .q-category{color:#9aa9bf;font-size:13px}
+
+    .q-text{font-size:18px;margin-bottom:12px}
+
+    .options{display:grid;gap:10px}
+    .option{
+      background:transparent;border:1px solid rgba(255,255,255,0.04);
+      padding:12px;border-radius:10px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;transition:all .14s;
+    }
+    .option:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(2,6,23,0.4)}
+    .option.selected{border-color:rgba(124,92,255,0.9);background:linear-gradient(90deg, rgba(124,92,255,0.06), rgba(0,212,255,0.02))}
+    .option.correct{border-color:#22c55e;background:rgba(34,197,94,0.06)}
+    .option.wrong{border-color:#ef4444;background:rgba(239,68,68,0.06)}
+
+    .controls{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+    button{border:0;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,#7c5cff,#00d4ff);color:#02101a}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#e6eef8}
+    .timer-wrap{margin-bottom:12px}
+    .timer-line{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .timer-text{font-weight:800;color:#9aa9bf}
+    .progress-bar{height:10px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden}
+    .progress-inner{height:100%;width:100%;background:linear-gradient(90deg,#7c5cff,#00d4ff);transition:width 1s linear}
+
+    .meta{display:flex;flex-direction:column;gap:12px}
+    .meta .card-item{padding:12px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .score{font-size:28px;font-weight:800;color:#22c55e}
+    .small{font-size:13px;color:#9aa9bf}
+
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.03);font-weight:700}
+
+    footer.small{text-align:center;color:#9aa9bf;margin-top:12px;font-size:13px}
+
+    @media (max-width: 768px) {
+      .card{padding:14px}
+      h1{font-size:18px}
+      .q-text{font-size:16px}
+      .option{padding:10px}
+    }
+    @media (max-width: 412px) {
+      body{padding:10px}
+      .card{grid-template-columns:1fr;padding:12px;gap:12px;border-radius:12px}
+      aside.side{display:none} 
+      .logo{width:40px;height:40px}
+      h1{font-size:16px}
+      .lead{font-size:12px}
+      .q-text{font-size:15px}
+      .option{padding:10px;font-size:14px}
+      .controls{justify-content:center}
+      .pill{padding:5px 8px;font-size:13px}
+      .progress-bar{height:8px}
+    }
